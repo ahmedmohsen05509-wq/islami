@@ -1,0 +1,42 @@
+name: islami
+description: "Islami - Comprehensive Islamic Application"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_svg: ^2.0.10+1
+  shared_preferences: ^2.2.2
+  audioplayers: ^6.0.0
+  http: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/svgs/
+    - assets/fonts/
+    - assets/json/
+    - assets/suras/
+    - assets/hadeeth/
+
+  fonts:
+    - family: Janna
+      fonts:
+        - asset: assets/fonts/Janna LT Bold.ttf
+          weight: 700
+    - family: Kamali
+      fonts:
+        - asset: assets/fonts/KamaliRegular-pg81r.ttf
